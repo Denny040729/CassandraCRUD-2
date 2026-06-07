@@ -1,0 +1,16 @@
+com\mycompany\cassandracrud\JakartaRestConfiguration.class
+com\mycompany\cassandracrud\persistencia\PersonaDB.class
+com\mycompany\cassandracrud\controlador\RelacionesController.class
+com\mycompany\cassandracrud\modelo\Persona.class
+com\mycompany\cassandracrud\modelo\Receta.class
+com\mycompany\cassandracrud\persistencia\RecetaDB.class
+com\mycompany\cassandracrud\utiles\ConfigFile.class
+com\mycompany\cassandracrud\controlador\RecetasController.class
+com\mycompany\cassandracrud\controlador\PersonasController.class
+com\mycompany\cassandracrud\modelo\RecetaRequest.class
+com\mycompany\cassandracrud\modelo\RelacionRequest.class
+com\mycompany\cassandracrud\resources\JakartaEE11Resource.class
+com\mycompany\cassandracrud\modelo\Ingrediente.class
+com\mycompany\cassandracrud\utiles\ConexionCassandra.class
+com\mycompany\cassandracrud\bean\CassandraBean.class
+com\mycompany\cassandracrud\modelo\PersonaRequest.class
